@@ -1,0 +1,1 @@
+{ "compilerOptions": { "allowJs": true, "checkJs": false, "jsx": "react-jsx", "noEmit": true, "lib": ["ES2022", "DOM"], "module": "ESNext", "moduleResolution": "Bundler", "skipLibCheck": true }, "include": ["src"] }

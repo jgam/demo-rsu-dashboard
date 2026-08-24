@@ -18,4 +18,11 @@ The workflow is driven by `AGENTS.md` and covers implementation, unit tests with
 
 No application framework is imposed by this starter. The unit-test skill adapts to the framework selected by the project.
 
+## RSU Operations dashboard
+
+Run `npm install` followed by `npm run dev` to start the responsive React dashboard.
+
+`vulnerable.js` is an intentionally vulnerable, non-imported training fixture for
+security-scanner validation. It must not be deployed or imported by the app.
+
 The hook runs after Codex file-writing tools and injects a mandatory instruction to execute the installed ISMS-P plugin skills. Codex command hooks cannot invoke a skill directly, so the hook enforces execution through the agent loop and makes an unavailable plugin an explicit blocker.
